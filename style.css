@@ -64,7 +64,8 @@ body {
 }
 
 .logo-icon {
-    font-size: 1.3rem;
+    width: 30px;
+    height: 30px;
 }
 
 /* Hlavní obsah */
@@ -153,7 +154,8 @@ p.description {
 }
 
 .dl-icon {
-    font-size: 2.4rem;
+    width: 56px;
+    height: 56px;
     margin-bottom: 12px;
 }
 

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ikona Zahradního systému (stejná jako v Android aplikaci) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <path fill="#3A7D44" d="M24,2a22,22 0 1,0 0.1,0z"/>
+  <path fill="#FFFFFF" d="M36,11C20,11 12,19 13,29c0,2 1,4 2,5l-3,3 2,2 3,-3c10,6 22,-3 19,-25zM18,32c3,-7 8,-11 13,-13c-5,4 -9,8 -11,14z"/>
+</svg>
